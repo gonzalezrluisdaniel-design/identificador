@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUIS DANIEL</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }body {
+  background: #000;
+  overflow: hidden;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+}
+
+.marquee {
+  position: absolute;
+  white-space: nowrap;
+  font-size: 90px;
+  font-weight: 900;
+  letter-spacing: 8px;
+  color: #39ff14;
+  text-shadow:
+    0 0 5px #39ff14,
+    0 0 10px #39ff14,
+    0 0 20px #39ff14,
+    0 0 40px #39ff14;
+  animation: moverIzquierda 18s linear infinite;
+  transform: scaleY(1.2);
+}
+
+@keyframes moverIzquierda {
+  from {
+    transform: translateX(100vw) scaleY(1.2);
+  }
+  to {
+    transform: translateX(-120vw) scaleY(1.2);
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="marquee">LUIS DANIEL</div>
+</body>
+</html>
